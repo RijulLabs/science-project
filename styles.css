@@ -8,3 +8,5 @@
 .science-diagram .caption{max-width:620px;margin:12px auto 0;font-size:13px;line-height:1.55;color:#536a80}
 @media(max-width:620px){.science-diagram{padding:15px 8px}.science-diagram h3{font-size:19px}.science-diagram .diagram-subtitle{font-size:12px}.science-diagram svg{min-width:0}}
 @media print{.science-diagram{box-shadow:none;background:#fff;border:1px solid #cbdfea}.science-diagram svg{max-height:220px}}
+
+.diagram-link{display:inline-block;background:#e9f5ff;border:1px solid #c8e2f5;color:#155a91;padding:11px 15px;border-radius:11px;text-decoration:none;font-weight:700}.diagram-link:hover{background:#dcefff}
